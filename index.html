@@ -1,1 +1,67 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Reserva</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Campus Reserva</h1>
+    <p>Sistema de reserva de espacios universitarios</p>
+
+    <nav>
+        <button onclick="mostrar('inicio')">Inicio</button>
+        <button onclick="mostrar('buscar')">Buscar espacios</button>
+        <button onclick="mostrar('reservas')">Mis reservas</button>
+    </nav>
+</header>
+
+<main>
+
+    <section id="inicio">
+        <h2>Bienvenido a Campus Reserva</h2>
+        <p>Encuentra y reserva aulas, laboratorios y salas de estudio.</p>
+        <button onclick="mostrar('buscar')">Buscar espacio</button>
+    </section>
+
+    <section id="buscar" class="oculto">
+        <h2>Espacios disponibles</h2>
+
+        <div class="espacio">
+            <h3>Aula A-204</h3>
+            <p>Capacidad: 30 personas</p>
+            <button onclick="reservar('Aula A-204')">Reservar</button>
+        </div>
+
+        <div class="espacio">
+            <h3>Laboratorio L-105</h3>
+            <p>Capacidad: 24 personas</p>
+            <button onclick="reservar('Laboratorio L-105')">Reservar</button>
+        </div>
+
+        <div class="espacio">
+            <h3>Sala de estudio S-02</h3>
+            <p>Capacidad: 8 personas</p>
+            <button onclick="reservar('Sala de estudio S-02')">Reservar</button>
+        </div>
+    </section>
+
+    <section id="reservas" class="oculto">
+        <h2>Mis reservas</h2>
+        <ul id="lista"></ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Campus Reserva - Universidad</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
